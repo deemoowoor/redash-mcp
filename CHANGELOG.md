@@ -1,5 +1,7 @@
 # Changelog
 
+## [v0.1.2](https://github.com/deemoowoor/redash-mcp/compare/v0.1.0...v0.1.2) - 2026-12-11
+
 ## [v0.1.2](https://github.com/suthio/redash-mcp/compare/v0.1.1...v0.1.2) - 2026-11-21
 
 - chore(deps): bump sigstore/cosign-installer from 4.1.2 to 4.1.3 by @dependabot[bot] in https://github.com/suthio/redash-mcp/pull/129
