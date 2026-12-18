@@ -747,9 +747,9 @@ describe('RedashClient', () => {
 
       const result = await client.getDashboardBySlug('test-dashboard');
 
-      expect(mockAxiosInstance.get).toHaveBeenCalledWith('/api/dashboards/test-dashboard', {
-        params: { legacy: null }
-      });
+      const [[url, config]] = mockAxiosInstance.get.mock.calls;
+      const realAxios = jest.requireActual<typeof import('axios')>('axios').default;
+      expect(realAxios.getUri({ ...config, url })).toBe('/api/dashboards/test-dashboard?legacy=true');
       expect(result).toEqual(mockDashboard);
     });
 
@@ -1581,6 +1581,7 @@ describe('RedashClient', () => {
 
       const result = await client.updateAlert(1, updateData);
 
+      expect(mockAxiosInstance.get).not.toHaveBeenCalled();
       expect(mockAxiosInstance.post).toHaveBeenCalledWith('/api/alerts/1', updateData);
       expect(result.name).toBe('Updated Alert');
     });

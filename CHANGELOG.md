@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.3](https://github.com/suthio/redash-mcp/compare/v0.1.2...v0.1.3) - 2026-12-18
+
+- fix: send legacy flag for dashboard slug lookups by @jahales in https://github.com/suthio/redash-mcp/pull/132
+- Support alert selector/muted and merge options on update_alert by @deemoowoor in https://github.com/suthio/redash-mcp/pull/117
+- fix: send visualization_id as null for text widgets (fixes #99) by @deemoowoor in https://github.com/suthio/redash-mcp/pull/100
+
 ## [v0.1.2](https://github.com/suthio/redash-mcp/compare/v0.1.1...v0.1.2) - 2026-11-21
 
 - chore(deps): bump sigstore/cosign-installer from 4.1.2 to 4.1.3 by @dependabot[bot] in https://github.com/suthio/redash-mcp/pull/129
